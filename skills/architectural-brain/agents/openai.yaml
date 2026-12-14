@@ -1,0 +1,14 @@
+interface:
+  display_name: Architectural Brain | العقل المعماري
+  short_description: تنسيق التصميم والمراجعة وحفظ قرارات المشروع
+  default_prompt: استخدم $architectural-brain لإدارة هذا المشروع وتحديد الخطوة المناسبة
+    مع حفظ القرارات المعتمدة.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

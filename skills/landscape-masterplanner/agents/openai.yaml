@@ -1,0 +1,13 @@
+interface:
+  display_name: Landscape Masterplanner
+  short_description: تخطيط احترافي للحدائق واللاندسكيب والاستثمار والمناسيب والحركة
+  default_prompt: استخدم $landscape-masterplanner لدراسة هذه الأرض أو الحديقة من الصفر، مع تثبيت حدود الموقع وتحليل المناسيب والمداخل والجوار والمناخ، ثم تطوير البرنامج والحركة والاستثمار واللغة التصميمية ومراجعة الحل احترافياً.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

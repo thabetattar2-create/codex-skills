@@ -1,0 +1,15 @@
+interface:
+  display_name: Architectural Loop | التدقيق المعماري
+  short_description: مراجعة الماستر بلان ومطابقة التصورات بحلقة تصحيح موثقة
+  default_prompt: استخدم $architectural-verification-loop لفحص الماستر بلان المرفق
+    وتثبيت حدوده ومداخله ومناسيبه ثم إنشاء تصور ومراجعته وتصحيح اختلافاته مع توضيح
+    ما لا يمكن التحقق منه.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

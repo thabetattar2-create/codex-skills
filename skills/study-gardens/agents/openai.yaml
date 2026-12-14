@@ -1,0 +1,14 @@
+interface:
+  display_name: دراسة الحدائق
+  short_description: دراسة المناسيب والفعاليات وجماليات الخطوط والممرات
+  default_prompt: استخدم $study-gardens لدراسة هذه الحديقة وتحليل النماذج المرجعية،
+    مع تثبيت حدود الأرض وربط المناسيب والمداخل وتنظيم الخطوط والممرات والفعاليات.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,14 @@
+interface:
+  display_name: lock-architectural-geometry
+  short_description: قفل هندسة المبنى مع تعديل الإكساء والطراز ضمن حدود طلبك
+  default_prompt: استخدم $lock-architectural-geometry لإعادة إظهار المبنى المرفق مع
+    تثبيت هندسته وتطبيق التغييرات التي أطلبها فقط.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
