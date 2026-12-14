@@ -1,0 +1,6 @@
+interface:
+  display_name: "الدياغرام السكني"
+  short_description: "خامات وتعتيم ودمج CAD مع الجوار وفق السكن الاقتصادي"
+  default_prompt: "استخدم $residential-diagrams لعمل دياغرام سكني بخامات مقروءة وتعتيم انتقائي ونموذج كاد مستقل مدمج مع خلفية الجوار، وفق معايير السكن الاقتصادي."
+policy:
+  allow_implicit_invocation: true

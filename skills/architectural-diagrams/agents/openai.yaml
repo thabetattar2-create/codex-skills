@@ -1,0 +1,6 @@
+interface:
+  display_name: "الدياغرامات المعمارية"
+  short_description: "تركيب دياغرام CAD على جوار مرندر بأسلوب مدى والأندلس"
+  default_prompt: "استخدم $architectural-diagrams بطريقة مدى الأساسية: رندر الجوار منفصلاً وتركيب نموذج الكاد عليه، مع الاستفادة من الأندلس كمرجع قوي وعرض المسميات والمساحات والنسب بخط قمرة."
+policy:
+  allow_implicit_invocation: true

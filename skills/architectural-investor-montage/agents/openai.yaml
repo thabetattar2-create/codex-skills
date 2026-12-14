@@ -1,0 +1,4 @@
+interface:
+  display_name: "مونتاج معماري استثماري"
+  short_description: "مونتاج معماري للمستثمر: خرائط ودياغرام ومشاهد"
+  default_prompt: "استخدم $architectural-investor-montage لإنجاز مونتاج معماري استثماري وفق أسلوبنا المعتمد، مع تطبيق التصحيحات السابقة وفحوص التسليم."

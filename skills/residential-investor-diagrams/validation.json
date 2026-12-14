@@ -1,0 +1,24 @@
+{
+  "version": "1.0",
+  "date": "2026-11-06",
+  "skill_structure_valid": true,
+  "relative_resource_links_verified": 34,
+  "portable_paths": true,
+  "qomra_bold_selected_in_ffmpeg": true,
+  "source_overwrite_rejected": true,
+  "bad_frame_range_rejected": true,
+  "bad_percentage_rejected": true,
+  "bad_count_rejected": true,
+  "registration_test": {
+    "inliers": 33,
+    "median_error_guide_px": 0.5997428297996521,
+    "coverage": 0.4057500510798789
+  },
+  "composition_test": {
+    "canvas": [
+      3462,
+      2308
+    ],
+    "source_pass_unchanged": true
+  }
+}

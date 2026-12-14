@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "project_name": "",
+  "project_root": ".",
+  "approved_picture_version": "",
+  "script_version": "",
+  "style_profile": "",
+  "fps": 24,
+  "canvas": [1920, 1080],
+  "safe_rect": [77, 43, 1843, 1037],
+  "audio_mode": "unresolved",
+  "geometry_authority": [],
+  "facts": [],
+  "assets": [],
+  "shots": [],
+  "decisions": [],
+  "requested_deliverables": [],
+  "expected_total_frames": null,
+  "require_clean_exports": false,
+  "clean_exports": [],
+  "manual_checks": []
+}

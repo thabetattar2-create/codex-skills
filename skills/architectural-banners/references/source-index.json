@@ -1,0 +1,83 @@
+[
+  {
+    "project": "الأندلس",
+    "source": "C:\\Users\\ASUS\\Documents\\Codex\\2026-11-03\\architectural-investor-montage-architectural-investor-montage\\outputs\\حديقة الأندلس — الكارد الاستثماري المعتمد V07\\معاينة البانر.jpg",
+    "source_size": [
+      1500,
+      1000
+    ],
+    "preview": "assets/andalus.jpg",
+    "status": "visual_reference; approval not inferred from filename"
+  },
+  {
+    "project": "180 ڤيو",
+    "source": "C:\\Users\\ASUS\\Documents\\Codex\\2026-10-31\\new-chat\\outputs\\180view-banner-v3-detail\\180View-Investor-Banner-3462x2308.png",
+    "source_size": [
+      3462,
+      2308
+    ],
+    "preview": "assets/180view.jpg",
+    "status": "visual_reference; approval not inferred from filename"
+  },
+  {
+    "project": "مدى",
+    "source": "C:\\Users\\ASUS\\Documents\\Codex\\2026-11-05\\mada-investor-montage\\outputs\\مدى — بانر القناطر V04\\مدى — بانر V04 — المرحلة 1.png",
+    "source_size": [
+      3462,
+      2308
+    ],
+    "preview": "assets/mada.jpg",
+    "status": "visual_reference; approval not inferred from filename"
+  },
+  {
+    "project": "برج المهندسين",
+    "source": "C:\\Users\\ASUS\\Documents\\Codex\\2026-11-03\\architectural-investor-montage-architectural-investor-montage\\outputs\\برج المهندسين — بانر القوس V04\\معاينة بانر القوس.jpg",
+    "source_size": [
+      1500,
+      1000
+    ],
+    "preview": "assets/engineers.jpg",
+    "status": "visual_reference; approval not inferred from filename"
+  },
+  {
+    "project": "أبراج المحطة",
+    "source": "C:\\Users\\ASUS\\Documents\\Codex\\2026-11-05\\new-chat-4\\outputs\\أبراج المحطة - بنر استثماري زاوية مائلة v03.png",
+    "source_size": [
+      1672,
+      941
+    ],
+    "preview": "assets/station.jpg",
+    "status": "visual_reference; approval not inferred from filename"
+  },
+  {
+    "project": "حماة مول",
+    "source": "C:\\Users\\ASUS\\Documents\\Codex\\2026-11-05\\new-chat-4\\outputs\\حماة مول - بانر ليلي قمرة نهائي v03.png",
+    "source_size": [
+      1672,
+      941
+    ],
+    "preview": "assets/hama-mall.jpg",
+    "status": "visual_reference; approval not inferred from filename"
+  },
+  {
+    "project": "المغيلة",
+    "source": "C:\\Users\\ASUS\\Documents\\Codex\\2026-10-31\\new-chat\\outputs\\mughila-banner-v5-retail-details\\Mughila-Investor-Banner-3462x2308.png",
+    "source_size": [
+      3462,
+      2308
+    ],
+    "preview": "assets/mughila.jpg",
+    "status": "visual_reference; approval not inferred from filename"
+  },
+  {
+    "project": "مدى — لوحة الشارع الثابتة",
+    "source": "C:\\Users\\ASUS\\Documents\\Codex\\2026-11-06\\new-chat\\outputs\\mada-champagne\\Mada-10000x4000.png",
+    "source_size": [
+      10000,
+      4000
+    ],
+    "preview": "assets/mada-street-champagne.jpg",
+    "editable": "C:\\Users\\ASUS\\Documents\\Codex\\2026-11-06\\new-chat\\outputs\\mada-champagne\\Mada-editable-source.zip",
+    "status": "User approved this street-banner style for future projects on 2026-11-22."
+  }
+]
