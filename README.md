@@ -6,6 +6,7 @@
 
 | المهارة | الاستخدام |
 | --- | --- |
+| [arabic-story-montage](skills/arabic-story-montage/SKILL.md) | إخراج الحكاية بصوت الراوي ومزامنة الكلمات العربية وعودة اللون على طريقة فيلم الوعد. |
 | [architectural-banners](skills/architectural-banners/SKILL.md) | البانرات والبطاقات المعمارية الاستثمارية. |
 | [architectural-diagrams](skills/architectural-diagrams/SKILL.md) | الدياغرامات المعمارية ومزج نموذج المشروع مع الخلفية. |
 | [architectural-investment-script](skills/architectural-investment-script/SKILL.md) | كتابة ومراجعة السكربت المعماري الاستثماري. |
