@@ -7,6 +7,7 @@
 | المهارة | الاستخدام |
 | --- | --- |
 | [arabic-story-montage](skills/arabic-story-montage/SKILL.md) | إخراج الحكاية بصوت الراوي ومزامنة الكلمات العربية وعودة اللون على طريقة فيلم الوعد. |
+| [arabic-traffic-motion](skills/arabic-traffic-motion/SKILL.md) | إخراج سلسلة توعية مرورية عمودية وتثبيت تتابع المركبات والمقدم والتعليق. |
 | [architectural-banners](skills/architectural-banners/SKILL.md) | البانرات والبطاقات المعمارية الاستثمارية. |
 | [architectural-diagrams](skills/architectural-diagrams/SKILL.md) | الدياغرامات المعمارية ومزج نموذج المشروع مع الخلفية. |
 | [architectural-investment-script](skills/architectural-investment-script/SKILL.md) | كتابة ومراجعة السكربت المعماري الاستثماري. |
@@ -19,6 +20,7 @@
 | [pixel-story-director](skills/pixel-story-director/SKILL.md) | إخراج أفلام البيكسل القصصية مع [لوحة بصرية محلية](skills/pixel-story-director/references/atlas.html) وفحص تتابع الحركة والتوقيت. |
 | [residential-diagrams](skills/residential-diagrams/SKILL.md) | دياغرامات المشاريع السكنية والخدمات والحركة. |
 | [residential-investor-diagrams](skills/residential-investor-diagrams/SKILL.md) | الدياغرامات السكنية الموجهة للمستثمر. |
+| [survey-to-architectural-tour](skills/survey-to-architectural-tour/SKILL.md) | توثيق الوضع الراهن وربط المسح والصور بنموذج مراجعة وجولة معمارية. |
 | [urban-expansion-map-film](skills/urban-expansion-map-film/SKILL.md) | أفلام حدود المدن والتوسع العمراني بالخرائط. |
 
 ## مهارات مسترجعة من مرفقات ChatGPT
