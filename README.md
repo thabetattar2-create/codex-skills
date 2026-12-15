@@ -15,6 +15,7 @@
 | [hama-noria-reference-network](skills/hama-noria-reference-network/SKILL.md) | ربط أدلة ومراجع وأفلام بحث نواعير حماة. |
 | [investment-map-tour](skills/investment-map-tour/SKILL.md) | جولات خرائط الاستثمار وحركة الكاميرا وبطاقات المشاريع. |
 | [outfit-on-model](skills/outfit-on-model/SKILL.md) | تنسيق الملابس على عارضة وصور إعلانية. |
+| [pixel-story-director](skills/pixel-story-director/SKILL.md) | إخراج أفلام البيكسل القصصية مع [لوحة بصرية محلية](skills/pixel-story-director/references/atlas.html) وفحص تتابع الحركة والتوقيت. |
 | [residential-diagrams](skills/residential-diagrams/SKILL.md) | دياغرامات المشاريع السكنية والخدمات والحركة. |
 | [residential-investor-diagrams](skills/residential-investor-diagrams/SKILL.md) | الدياغرامات السكنية الموجهة للمستثمر. |
 | [urban-expansion-map-film](skills/urban-expansion-map-film/SKILL.md) | أفلام حدود المدن والتوسع العمراني بالخرائط. |
